@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UI/UX Playbook — Component Playground</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../README.md">UI/UX Playbook</a>
+    <span class="muted">Component playground</span>
+    <a href="../QUICK-DECISION-GUIDE.md">Decision guide ↗</a>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">LEARN BY INTERACTING</p>
+      <h1>Component playground</h1>
+      <p>Try common controls, inspect their behaviour, and learn when each pattern is appropriate. This is a learning demo, not a production component library.</p>
+    </section>
+
+    <div class="layout">
+      <nav class="nav">
+        <button class="nav-item active" data-panel="forms">Inputs & selectors</button>
+        <button class="nav-item" data-panel="buttons">Buttons & feedback</button>
+        <button class="nav-item" data-panel="states">Component states</button>
+        <button class="nav-item" data-panel="principles">Design decision notes</button>
+      </nav>
+
+      <section class="content">
+        <section class="panel active" id="forms">
+          <div class="section-heading">
+            <div><p class="eyebrow">FORM CONTROLS</p><h2>Choose the right input</h2></div>
+            <span class="pill">Interactive</span>
+          </div>
+          <div class="demo-grid">
+            <article class="demo-card">
+              <h3>Text input</h3><p class="muted">Free-form, short answer.</p>
+              <label for="full-name">Full name</label>
+              <input id="full-name" placeholder="e.g. Alex Morgan">
+              <small>Use for names, titles, and other user-authored values.</small>
+            </article>
+            <article class="demo-card">
+              <h3>Select</h3><p class="muted">One value from a manageable list.</p>
+              <label for="country">Country</label>
+              <select id="country"><option>India</option><option>United States</option><option>United Kingdom</option><option>Australia</option></select>
+              <small>Prefer a native select when it meets the need.</small>
+            </article>
+            <article class="demo-card">
+              <h3>Radio group</h3><p class="muted">One of a few visible choices.</p>
+              <fieldset><legend>Billing cycle</legend>
+                <label class="choice"><input type="radio" name="cycle" value="Monthly" checked> Monthly</label>
+                <label class="choice"><input type="radio" name="cycle" value="Yearly"> Yearly</label>
+              </fieldset>
+              <small>Make all options visible when comparison matters.</small>
+            </article>
+            <article class="demo-card">
+              <h3>Checkboxes</h3><p class="muted">Independent or multiple choices.</p>
+              <label class="choice"><input type="checkbox" checked> Analytics</label>
+              <label class="choice"><input type="checkbox"> Team reports</label>
+              <small>Use for optional settings or multi-select forms.</small>
+            </article>
+            <article class="demo-card">
+              <h3>Switch</h3><p class="muted">An immediate on/off setting.</p>
+              <label class="switch-row"><span>Email notifications</span><input type="checkbox" role="switch" checked></label>
+              <small>Explain the setting; don't rely on colour alone.</small>
+            </article>
+            <article class="demo-card">
+              <h3>Search input</h3><p class="muted">Find an item in a collection.</p>
+              <label for="search">Search projects</label>
+              <input id="search" type="search" placeholder="Search projects…">
+              <small>For large option sets, consider a combobox with suggestions.</small>
+            </article>
+            <article class="demo-card">
+              <h3>Range</h3><p class="muted">Approximate value selection.</p>
+              <label for="seats">Team seats: <output id="seat-value">5</output></label>
+              <input id="seats" type="range" min="1" max="25" value="5">
+              <small>Provide a numeric alternative when precision matters.</small>
+            </article>
+            <article class="demo-card">
+              <h3>Textarea</h3><p class="muted">Long-form content.</p>
+              <label for="notes">Project notes</label>
+              <textarea id="notes" rows="3" placeholder="Add context…"></textarea>
+              <small>Use for multi-line user-authored content.</small>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel" id="buttons">
+          <div class="section-heading"><div><p class="eyebrow">ACTIONS</p><h2>Buttons and feedback</h2></div></div>
+          <div class="demo-card">
+            <h3>Button hierarchy</h3>
+            <div class="button-row">
+              <button class="btn primary" id="save">Save changes</button>
+              <button class="btn secondary">Preview</button>
+              <button class="btn ghost">Cancel</button>
+              <button class="btn danger">Delete</button>
+            </div>
+            <p id="feedback" class="feedback" role="status" aria-live="polite">Try the save action.</p>
+          </div>
+          <div class="demo-card">
+            <h3>Motion and reduced motion</h3>
+            <p class="muted">The pulse is a brief acknowledgement, not a substitute for a clear status message.</p>
+            <button class="btn primary" id="pulse">Pulse to confirm</button>
+            <div class="pulse-box" id="pulse-box" aria-hidden="true"></div>
+          </div>
+        </section>
+
+        <section class="panel" id="states">
+          <div class="section-heading"><div><p class="eyebrow">COMPONENT STATES</p><h2>Design beyond the default</h2></div></div>
+          <div class="demo-grid">
+            <article class="demo-card"><h3>Default</h3><input placeholder="Default input"></article>
+            <article class="demo-card"><h3>Focus</h3><input class="force-focus" value="Focused input" aria-label="Focused example"></article>
+            <article class="demo-card"><h3>Error</h3><label for="bad-email">Work email</label><input id="bad-email" class="error" value="not-an-email" aria-invalid="true" aria-describedby="email-error"><small id="email-error" class="error-text">Enter a valid email address.</small></article>
+            <article class="demo-card"><h3>Disabled</h3><input disabled value="Unavailable"></article>
+            <article class="demo-card"><h3>Loading</h3><button class="btn secondary" disabled><span class="spinner"></span> Saving…</button></article>
+            <article class="demo-card"><h3>Success</h3><p class="success-text">✓ Changes saved successfully.</p></article>
+          </div>
+        </section>
+
+        <section class="panel" id="principles">
+          <div class="section-heading"><div><p class="eyebrow">DESIGN RATIONALE</p><h2>Which principle applies?</h2></div></div>
+          <div class="demo-card">
+            <label for="problem">Choose a design problem</label>
+            <select id="problem">
+              <option value="fitts">Users miss a small action button</option>
+              <option value="hick">There are too many options</option>
+              <option value="feedback">Users don't know if an action worked</option>
+              <option value="proximity">Related content looks disconnected</option>
+              <option value="progressive">Advanced settings overwhelm new users</option>
+              <option value="recognition">Users must remember values</option>
+            </select>
+            <div class="answer" id="answer" aria-live="polite">
+              <strong>Fitts's Law</strong>
+              <p>Review target size, distance, placement, and spacing. Test the task on the actual device.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </div>
+    <footer>Original learning examples · Check the documentation and cited standards before shipping production UI.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

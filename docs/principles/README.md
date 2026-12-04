@@ -1,0 +1,41 @@
+# UX principles and laws
+
+- [Fitts's Law](fitts-law.md) — The time and effort to acquire a target are influenced by its size and distance.
+- [Hick-Hyman Law](hick-hyman-law.md) — Decision time tends to increase with the number and complexity of choices.
+- [Jakob's Law](jakobs-law.md) — People bring expectations formed by other products and familiar conventions.
+- [Miller's Law (often misapplied)](millers-law.md) — Working-memory capacity is limited; the famous 7±2 result is not a universal limit for menu items.
+- [Doherty Threshold](doherty-threshold.md) — Fast, continuous system feedback helps users stay engaged; the often-quoted 400 ms figure is a historical benchmark, not a hard modern requirement.
+- [Tesler's Law](teslers-law.md) — Every system has inherent complexity; design decides where that complexity is handled.
+- [Zeigarnik Effect](zeigarnik-effect.md) — Unfinished tasks can remain salient in memory under some conditions.
+- [Goal-Gradient Effect](goal-gradient-effect.md) — Effort can increase as a person perceives progress toward a goal.
+- [Von Restorff Effect](von-restorff-effect.md) — A visually distinctive item is more likely to stand out among similar items.
+- [Peak-End Rule](peak-end-rule.md) — People's retrospective evaluations can be influenced disproportionately by intense moments and endings.
+- [Serial Position Effect](serial-position-effect.md) — Items near the beginning and end of a sequence can be remembered differently from middle items.
+- [Recognition over Recall](recognition-over-recall.md) — Interfaces should make options and context visible instead of requiring users to remember them.
+- [Visibility of System Status](visibility-of-system-status.md) — Keep users informed about what the system is doing through timely, understandable feedback.
+- [User Control and Freedom](user-control-and-freedom.md) — Provide clear exits, undo, cancel, and recovery from accidental actions.
+- [Error Prevention](error-prevention.md) — Prevent problems where possible rather than only explaining errors afterward.
+- [Consistency and Standards](consistency-and-standards.md) — Similar controls and concepts should behave consistently and follow platform conventions.
+- [Match Between System and Real World](match-system-real-world.md) — Use language, concepts, and ordering familiar to the intended audience.
+- [Aesthetic-Usability Effect](aesthetic-usability-effect.md) — People may perceive attractive interfaces as easier to use, even when usability is unchanged.
+- [Law of Proximity](law-of-proximity.md) — Elements close together are perceived as related.
+- [Law of Similarity](law-of-similarity.md) — Elements that share visual properties are perceived as related.
+- [Law of Continuity](law-of-continuity.md) — People tend to follow aligned paths and continuous visual flows.
+- [Law of Closure](law-of-closure.md) — People mentally complete incomplete shapes or patterns.
+- [Figure-Ground](figure-ground.md) — People distinguish a focal object from its surrounding background.
+- [Law of Common Region](common-region.md) — Elements enclosed by the same boundary are perceived as belonging together.
+- [Law of Common Fate](common-fate.md) — Elements moving in the same direction are perceived as related.
+- [Serial Position Effect](serial-position.md) — Position can influence recall in ordered lists.
+- [Postel's Law](postels-law.md) — The traditional formulation suggests being conservative in what you send and liberal in what you accept; apply cautiously in modern systems.
+- [Pareto Principle (80/20 heuristic)](pareto-principle.md) — In some contexts, a minority of causes or features account for a large share of outcomes.
+- [Task Completion and Feedback](serial-task-completion.md) — Users need clear acknowledgement and a comprehensible next step after completing a task.
+- [Information Scent](information-scent.md) — Labels and cues help people predict whether a path contains what they need.
+- [Progressive Disclosure](progressive-disclosure.md) — Show essential information first and reveal advanced detail when it becomes relevant.
+- [Affordance](affordance.md) — An affordance is an action possibility offered by an object or interface.
+- [Signifiers](signifiers.md) — A signifier communicates where and how an action can happen.
+- [Natural Mapping](mapping.md) — The relationship between a control and its effect should be understandable.
+- [Constraints](constraints.md) — Limit possible actions to reduce invalid states and mistakes.
+- [Cognitive Load](cognitive-load.md) — Working memory is limited; unnecessary mental effort can interfere with task performance.
+- [Mental Models](mental-models.md) — Users approach products with expectations about how a system works.
+- [Goal Gradient Effect](goal-gradient.md) — Perceived progress can increase motivation to complete a goal.
+- [Peak-End Rule](peak-end.md) — Memorable moments and endings can shape retrospective evaluation.

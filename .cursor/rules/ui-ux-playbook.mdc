@@ -1,0 +1,16 @@
+---
+description: Apply the UI/UX Playbook when designing or implementing user interfaces
+alwaysApply: true
+---
+
+Follow `AGENTS.md` as the primary design and implementation instruction.
+
+For UI work, consult:
+- `QUICK-DECISION-GUIDE.md` for problem-to-principle selection.
+- `docs/components/` for component choice, anatomy, states, and accessibility.
+- `docs/principles/` for UX laws and caveats.
+- `docs/patterns/` for interaction and motion patterns.
+- `docs/accessibility/` for accessibility review.
+- `docs/product-patterns/` for SaaS and product workflows.
+
+Do not mechanically apply every law. Explain only the principles that actually influence the design. Include responsive behaviour, empty/loading/error/success states where relevant, semantic controls, keyboard support, and reduced-motion behaviour.
